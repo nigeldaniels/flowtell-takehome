@@ -1,0 +1,18 @@
+Title: Cannot login to my account
+Description: I've been trying to login for the past hour but keep getting an error message saying 'Invalid credentials' even though I'm sure my password is correct. This is blocking me from accessing my work.
+
+Title: Charged twice this month
+Description: I noticed on my credit card statement that I was charged $29.99 twice on the same day (Dec 15th). I should only have one subscription. Please refund the duplicate charge.
+
+Title: Add export to CSV feature
+Description: It would be really helpful if we could export our data to CSV format. Currently, we can only view it in the app but can't analyze it in Excel or other tools.
+
+Title: App crashes when uploading large files
+Description: Whenever I try to upload a file larger than 10MB, the application crashes and I have to restart. This is very frustrating when working with video files.
+
+Title: Dark mode support
+Description: Please add a dark mode option. I work late at night and the bright white interface hurts my eyes. Many modern apps have this feature.
+
+Title: Need help connecting to API
+Description: I'm a developer trying to integrate your API but I'm getting 401 errors. I've followed the documentation but still can't authenticate. Can someone help?
+
