@@ -3,7 +3,7 @@ version: '3.8'
 services:
   postgres:
     image: postgres:15-alpine
-    container_name: flowtell-postgres
+    container_name: flowtel-postgres
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
@@ -18,13 +18,13 @@ services:
       timeout: 5s
       retries: 5
     networks:
-      - flowtell-network
+      - flowtel-network
 
   backend:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: flowtell-backend
+    container_name: flowtel-backend
     environment:
       DATABASE_URL: ${DATABASE_URL:-postgresql://postgres:postgres@postgres:5432/flowtell_db}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
@@ -40,13 +40,13 @@ services:
         condition: service_healthy
     command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
     networks:
-      - flowtell-network
+      - flowtel-network
 
   langgraph-agent:
     build:
       context: ./langgraph-agent
       dockerfile: Dockerfile
-    container_name: flowtell-langgraph-agent
+    container_name: flowtel-langgraph-agent
     environment:
       DATABASE_URL: ${DATABASE_URL:-postgresql://postgres:postgres@postgres:5432/flowtell_db}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
@@ -61,13 +61,13 @@ services:
         condition: service_healthy
     command: uvicorn main:app --host 0.0.0.0 --port 8001 --reload
     networks:
-      - flowtell-network
+      - flowtel-network
 
   frontend:
     build:
       context: ./frontend
       dockerfile: Dockerfile
-    container_name: flowtell-frontend
+    container_name: flowtel-frontend
     environment:
       NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
       NEXT_PUBLIC_LANGGRAPH_URL: ${NEXT_PUBLIC_LANGGRAPH_URL:-http://localhost:8001}
@@ -82,12 +82,12 @@ services:
       - langgraph-agent
     command: npm run dev
     networks:
-      - flowtell-network
+      - flowtel-network
 
 volumes:
   postgres_data:
 
 networks:
-  flowtell-network:
+  flowtel-network:
     driver: bridge
 

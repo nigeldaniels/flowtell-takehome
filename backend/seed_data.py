@@ -74,7 +74,7 @@ def run_analysis(ticket_ids):
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("Flowtell Ticket Analysis - Seed Data Script")
+    print("Flowtel Ticket Analysis - Seed Data Script")
     print("=" * 60)
     
     # Create tickets

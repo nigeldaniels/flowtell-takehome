@@ -3,7 +3,7 @@ from sqlalchemy.orm import sessionmaker, declarative_base, Session
 from typing import Generator
 import os
 
-DATABASE_URL: str = os.getenv("DATABASE_URL", "postgresql://postgres:postgres@postgres:5432/flowtell_db")
+DATABASE_URL: str = os.getenv("DATABASE_URL", "postgresql://postgres:postgres@postgres:5432/flowtel_db")
 
 engine = create_engine(DATABASE_URL, echo=True)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)

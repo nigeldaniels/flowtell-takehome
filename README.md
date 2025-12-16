@@ -1,4 +1,4 @@
-# Flowtell Take-Home Project
+# Flowtel Take-Home Project
 
 A full-stack application with FastAPI backend, Next.js frontend, and PostgreSQL database.
 

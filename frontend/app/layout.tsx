@@ -1,7 +1,7 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Flowtell - AI Ticket Analysis',
+  title: 'Flowtel - AI Ticket Analysis',
   description: 'AI-powered support ticket analysis system',
 }
 

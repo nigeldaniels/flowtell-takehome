@@ -9,7 +9,7 @@ from models import Ticket as TicketModel, AnalysisRun as AnalysisRunModel, Ticke
 import schemas
 from ai_service import analyze_tickets
 
-app = FastAPI(title="Flowtell API")
+app = FastAPI(title="Flowtel API")
 
 # CORS configuration
 origins = os.getenv("CORS_ORIGINS", "http://localhost:3000").split(",")
@@ -42,7 +42,7 @@ async def startup_event() -> None:
 
 @app.get("/")
 async def root() -> Dict[str, str]:
-    return {"message": "Welcome to Flowtell API"}
+    return {"message": "Welcome to Flowtel API"}
 
 
 @app.get("/health")
